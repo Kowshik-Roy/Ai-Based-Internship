@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "395026056023",
+    "project_id": "ai-based-internship-d2360",
+    "storage_bucket": "ai-based-internship-d2360.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:395026056023:android:04c71c438ddf07844d3412",
+        "android_client_info": {
+          "package_name": "com.baust.ai_basedinternshipprojectrecommendationsystem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "395026056023-2sh53j8ocbs1sg1mf839189saarquuum.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.baust.ai_basedinternshipprojectrecommendationsystem",
+            "certificate_hash": "4c815888086dae1afc5279bf8a1ca5adac241a82"
+          }
+        },
+        {
+          "client_id": "395026056023-6680e6ka33dtr4titla1ufsp5683boib.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIoVXAomkCatsSN46_kDBSQJTYazaYxo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "395026056023-6680e6ka33dtr4titla1ufsp5683boib.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
